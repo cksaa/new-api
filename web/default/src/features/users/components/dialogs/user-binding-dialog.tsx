@@ -29,7 +29,7 @@ import {
   EyeOff,
 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { SiGithub, SiDiscord } from 'react-icons/si'
+import { SiGithub, SiDiscord, SiGoogle } from 'react-icons/si'
 import { toast } from 'sonner'
 import { api } from '@/lib/api'
 import { Button } from '@/components/ui/button'
@@ -118,6 +118,13 @@ const BUILTIN_BINDINGS: ReadonlyArray<{
     label: 'Discord',
     icon: <SiDiscord className='h-4 w-4' />,
     statusKey: 'discord_oauth',
+  },
+  {
+    key: 'google_id',
+    field: 'google_id',
+    label: 'Google',
+    icon: <SiGoogle className='h-4 w-4' />,
+    statusKey: 'google_oauth',
   },
   {
     key: 'wechat_id',
